@@ -22,3 +22,5 @@ The Iris dataset is built into scikit-learn, so no data file is needed.
 ## Deploy
 
 On Streamlit Community Cloud, connect this repository and choose `app.py` as the main file.
+
+<img width="1113" height="837" alt="image" src="https://github.com/user-attachments/assets/ce719cb4-469f-4a87-90ab-d03ba0a6b38c" />
